@@ -5,7 +5,7 @@
 |---|---|---|
 | 202307226 | Zainab Mohamed Saeed | m1_auth |
 | 20XXXXXX |  | m2_catalog |
-| 20XXXXXX |  | m3_cart |
+| 202402533 | Khawla Ebrahim Abdulnabi | m3_cart |
 | 202408139 | Amnah Mansoor Habib | m4_orders |
 | 20XXXXXX |  | m5_admin |
 
