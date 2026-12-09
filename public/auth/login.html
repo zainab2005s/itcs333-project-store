@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account — Campus Marketplace</title>
+<style>
+
+        body { font-family: Arial, sans-serif; margin: 0;
+         }
+
+        header { padding: 16px 24px; border-bottom: 2px solid #8a1a86; display: flex; justify-content: space-between; align-items: center; }
+
+        main { max-width: 720px; margin: 24px auto; padding: 0 16px;
+         }
+
+        .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
+
+            padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
+
+        .status-box { background: #eef6ff; border: 1px solid #b6d4fe; padding: 12px 14px; border-radius: 6px; margin-bottom: 20px; }
+
+        .forms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+        .card { border: 1px solid #ccc; border-radius: 6px; padding: 16px; }
+
+        .field { margin-bottom: 12px; }
+
+        label { display: block; margin-bottom: 4px; font-weight: bold; }
+
+        input { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #aaa; border-radius: 4px; }
+
+        button { padding: 8px 14px; border: none; border-radius: 4px; background: #9e2886; color: #fff; cursor: pointer; }
+
+        button.secondary { background: #8d8282; }
+
+        .msg { margin-top: 10px; font-size: 0.92rem; }
+
+        .msg.ok { color: #1b5e20; }
+
+        .msg.err { color: #b71c1c; }
+</style>
+</head>
+<body>
+<header>
+<h1>Campus Marketplace — Auth</h1>
+<nav id="nav" style="display: flex; align-items: center; gap: 8px;">
+<img src="https://img.icons8.com/fluency/48/shop.png" alt="Logo" style="width: 28px; height: 28px; object-fit: contain;">
+ <a href="/index.html">Products</a>
+</nav>
+</header>
+<main>
+<div id="error-banner" class="error-banner" role="alert"></div>
+<section id="session-box" class="status-box">
+<strong>Session Status:</strong> <span id="session-text">Checking...</span>
+<button id="logout-btn" class="secondary" type="button" style="display:none; margin-left: 10px;">Logout</button>
+</section>
+<div class="forms-grid">
+<!-- Login -->
+<section class="card">
+<h2>Login</h2>
+<form id="login-form">
+<div class="field">
+<label for="login-username">Username</label>
+<input id="login-username" name="username" type="text" required>
+</div>
+<div class="field">
+<label for="login-password">Password</label>
+<input id="login-password" name="password" type="password" required>
+</div>
+<button type="submit">Sign In</button>
+<div id="login-msg" class="msg" aria-live="polite"></div>
+</form>
+</section>
+<!-- Register -->
+<section class="card">
+<h2>Register</h2>
+<form id="register-form">
+<div class="field">
+<label for="reg-username">Username</label>
+<input id="reg-username" name="username" type="text" required>
+</div>
+<div class="field">
+<label for="reg-password">Password</label>
+<input id="reg-password" name="password" type="password" required>
+</div>
+<button type="submit">Create Account</button>
+<div id="register-msg" class="msg" aria-live="polite"></div>
+</form>
+</section>
+</div>
+</main>
+<script src="/app.js"></script>
+<script src="/auth/auth.js"></script>
+</body>
+</html>
+ 
