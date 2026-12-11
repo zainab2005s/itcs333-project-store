@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login — Campus Marketplace</title>
+<style>
+
+    body { font-family: Arial, sans-serif; margin: 0; }
+
+    header { padding: 16px 24px; border-bottom: 2px solid #1a4f8a; }
+
+    main { padding: 24px; max-width: 420px; }
+
+    .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
+
+      padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
+
+    input { display: block; width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
+
+    button { padding: 8px 16px; }
+
+    .msg.err { color: #b71c1c; } .msg.ok { color: #1b5e20; }
+
+    form { margin-bottom: 32px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Campus Marketplace</h1>
+<a href="/index.html">Home</a> |
+<span id="session-text">Checking session...</span>
+<button id="logout-btn" style="display:none">Logout</button>
+</header>
+<main>
+<div id="error-banner" class="error-banner" role="alert"></div>
+<h2>Login</h2>
+<form id="login-form">
+<label>Username <input id="login-username" required></label>
+<label>Password <input id="login-password" type="password" required></label>
+<button type="submit">Login</button>
+<p id="login-msg" class="msg"></p>
+</form>
+<h2>Register</h2>
+<form id="register-form">
+<label>Username <input id="reg-username" required></label>
+<label>Password <input id="reg-password" type="password" required></label>
+<button type="submit">Create account</button>
+<p id="register-msg" class="msg"></p>
+</form>
+</main>
+<script src="/app.js"></script>
+<script src="/auth/auth.js"></script>
+</body>
+</html>
+ 
