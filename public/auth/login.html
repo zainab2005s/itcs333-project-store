@@ -3,95 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Account — Campus Marketplace</title>
+<title>Login — Campus Marketplace</title>
 <style>
 
-        body { font-family: Arial, sans-serif; margin: 0;
-         }
+    body { font-family: Arial, sans-serif; margin: 0; }
 
-        header { padding: 16px 24px; border-bottom: 2px solid #8a1a86; display: flex; justify-content: space-between; align-items: center; }
+    header { padding: 16px 24px; border-bottom: 2px solid #1a4f8a; }
 
-        main { max-width: 720px; margin: 24px auto; padding: 0 16px;
-         }
+    main { padding: 24px; max-width: 420px; }
 
-        .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
+    .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
 
-            padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
+      padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
 
-        .status-box { background: #eef6ff; border: 1px solid #b6d4fe; padding: 12px 14px; border-radius: 6px; margin-bottom: 20px; }
+    input { display: block; width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
 
-        .forms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    button { padding: 8px 16px; }
 
-        .card { border: 1px solid #ccc; border-radius: 6px; padding: 16px; }
+    .msg.err { color: #b71c1c; } .msg.ok { color: #1b5e20; }
 
-        .field { margin-bottom: 12px; }
-
-        label { display: block; margin-bottom: 4px; font-weight: bold; }
-
-        input { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #aaa; border-radius: 4px; }
-
-        button { padding: 8px 14px; border: none; border-radius: 4px; background: #9e2886; color: #fff; cursor: pointer; }
-
-        button.secondary { background: #8d8282; }
-
-        .msg { margin-top: 10px; font-size: 0.92rem; }
-
-        .msg.ok { color: #1b5e20; }
-
-        .msg.err { color: #b71c1c; }
+    form { margin-bottom: 32px; }
 </style>
 </head>
 <body>
 <header>
-<h1>Campus Marketplace — Auth</h1>
-<nav id="nav" style="display: flex; align-items: center; gap: 8px;">
-<img src="https://img.icons8.com/fluency/48/shop.png" alt="Logo" style="width: 28px; height: 28px; object-fit: contain;">
- <a href="/index.html">Products</a>
-</nav>
+<h1>Campus Marketplace</h1>
+<a href="/index.html">Home</a> |
+<span id="session-text">Checking session...</span>
+<button id="logout-btn" style="display:none">Logout</button>
 </header>
 <main>
 <div id="error-banner" class="error-banner" role="alert"></div>
-<section id="session-box" class="status-box">
-<strong>Session Status:</strong> <span id="session-text">Checking...</span>
-<button id="logout-btn" class="secondary" type="button" style="display:none; margin-left: 10px;">Logout</button>
-</section>
-<div class="forms-grid">
-<!-- Login -->
-<section class="card">
 <h2>Login</h2>
 <form id="login-form">
-<div class="field">
-<label for="login-username">Username</label>
-<input id="login-username" name="username" type="text" required>
-</div>
-<div class="field">
-<label for="login-password">Password</label>
-<input id="login-password" name="password" type="password" required>
-</div>
-<button type="submit">Sign In</button>
-<div id="login-msg" class="msg" aria-live="polite"></div>
+<label>Username <input id="login-username" required></label>
+<label>Password <input id="login-password" type="password" required></label>
+<button type="submit">Login</button>
+<p id="login-msg" class="msg"></p>
 </form>
-</section>
-<!-- Register -->
-<section class="card">
 <h2>Register</h2>
 <form id="register-form">
-<div class="field">
-<label for="reg-username">Username</label>
-<input id="reg-username" name="username" type="text" required>
-</div>
-<div class="field">
-<label for="reg-password">Password</label>
-<input id="reg-password" name="password" type="password" required>
-</div>
-<button type="submit">Create Account</button>
-<div id="register-msg" class="msg" aria-live="polite"></div>
+<label>Username <input id="reg-username" required></label>
+<label>Password <input id="reg-password" type="password" required></label>
+<button type="submit">Create account</button>
+<p id="register-msg" class="msg"></p>
 </form>
-</section>
-</div>
 </main>
-<script src="../app.js"></script>
-<script src="auth.js"></script>
+<script src="/app.js"></script>
+<script src="/auth/auth.js"></script>
 </body>
 </html>
  

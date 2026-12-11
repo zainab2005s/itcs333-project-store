@@ -154,8 +154,7 @@ async function handleRegister(e) {
 
         credentials: 'same-origin',
 
-        body: JSON.stringify({ username, password, is_admin: 0 })
-
+        body: JSON.stringify({ username, password })
     });
 
     if (!res) {
@@ -225,10 +224,6 @@ async function handleLogout() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-
-    // app.js also listens for DOMContentLoaded to call loadProducts() on index.html;
-
-    // on login.html #product-list doesn't exist so loadProducts() safely exits early.
 
     refreshSession();
 
