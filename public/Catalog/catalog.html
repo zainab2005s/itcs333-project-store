@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Marketplace - Catalog</title>
+ <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background-color: #f4f7f6; 
+    }
+
+    header { 
+      padding: 16px 24px; 
+      border-bottom: 2px solid #1a4f8a; 
+      background-color: #ffffff;
+    }
+
+    header h1 {
+      margin: 10px;
+    }
+
+    header nav a {
+      color: #1a4f8a;
+      margin-right: 10px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    main { 
+      padding: 24px; 
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .error-banner { 
+      background: #fdecea; 
+      color: #b71c1c; 
+      border: 1px solid #f5c6c0;
+      padding: 10px 14px; 
+      border-radius: 4px; 
+      margin: 12px; 
+      display: none; 
+    }
+
+    input, select { 
+      display: block; 
+      width: 100%; 
+      padding: 8px; 
+      margin: 6px 0 12px; 
+      box-sizing: border-box; 
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button { 
+      padding: 8px 16px; 
+      background-color: #123660;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    #product-list {
+       cursor: pointer;}
+
+    .product-card {
+      float: left;
+      width: 31%;      
+      margin: 1%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 16px;
+      box-sizing: border-box;
+      background-color: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+  <h1>Campus Marketplace</h1>
+  <nav>
+    <a href="../m3_cart/cart/m3.html">Cart</a> 
+    <hr> 
+    <a href="../orders/checkout.html">Order Page</a> 
+    <hr>
+    <a href="../auth/login.html">Back to Login</a> 
+  </nav>
+  <hr>
+</header>
+
+  <main>
+    <div id="error-banner" class="error-banner" role="alert"></div>
+
+   <section>
+  <h2 >Search</h2>
+  <input type="text" id="searchInput" placeholder="Product name...">
+  <button type="button" id="searchBtn">SEARCH</button> 
+  
+  <br><br>
+
+  <label for="categorySelect">Search by category:</label>
+  <select id="categorySelect">
+    <option value="">All Categories</option>
+  </select>
+  <hr>
+</section>
+
+      <h2>Products</h2>
+      <div id="product-list"></div>
+    </section>
+  </main>
+
+  <script src="m2.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shopping Cart</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+
+        header{
+            background-color: white;
+            padding: 20px;
+            border-bottom: 2px solid #1a4f8a;
+        }
+
+        main{
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .cart-item{
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button{
+            padding: 8px 14px;
+            background-color: #1a4f8a;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .remove{
+            background-color: #c0392b;
+        }
+
+        .total{
+            background-color: white;
+            padding: 15px;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Marketplace</h1>
+        <a href="../index.html">Back to Products</a>
+    </header>
+
+    <main>
+        <h2>My Shopping Cart</h2>
+
+        <p id="message"></p>
+
+        <div id="cart-items">
+            Loading cart...
+        </div>
+
+        <div class="total">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </main>
+
+    <script src="m3.js"></script>
+
+</body>
+</html>
